@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "human": {
+      "type": "http",
+      "url": "https://human-api.human-api.workers.dev/mcp"
+    }
+  }
+}
